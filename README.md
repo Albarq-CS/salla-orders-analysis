@@ -46,7 +46,3 @@ Use Python 3.11 with pandas and openpyxl. SQLite is included with Python.
 python -m pip install pandas openpyxl
 python analyze_3months.py
 ```
-
-Place an export with the matching schema next to the script as `3months.xlsx`. The script generates `monthly_orders_summary.csv` and `top_products_3months.csv` for Power BI.
-
-Use synthetic example data and visuals for the public portfolio version. Keep the original commercial data, report, and exports private unless sharing is authorized.
