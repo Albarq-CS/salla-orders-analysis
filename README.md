@@ -7,10 +7,10 @@ A three-month analysis of orders from a dates retailer on Salla. The project exa
 ## Dashboard Preview
 
 ### Monthly Analysis
-![Power BI dashboard showing monthly sales and order trends](dashboard-monthly.png)
+![Monthly Power BI dashboard](dashboard-monthly.png)
 
 ### Weekly Analysis
-![Power BI dashboard showing daily order values and top products](dashboard-week.png)
+![Weekly Power BI dashboard](dashboard-week.png)
 
 
 ## Workflow
