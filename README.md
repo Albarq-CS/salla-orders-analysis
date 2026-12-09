@@ -4,6 +4,15 @@ Salla e-commerce order analytics using Excel, Python, SQLite, and Power BI.
 
 A three-month analysis of orders from a dates retailer on Salla. The project examines monthly order volume, delivered-order net sales, and product demand by SKU.
 
+## Dashboard Preview
+
+### Monthly Analysis
+![Power BI dashboard showing monthly sales and order trends](dashboard-monthly.png)
+
+### Weekly Analysis
+![Power BI dashboard showing daily order values and top products](dashboard-week.png)
+
+
 ## Workflow
 
 1. Validated weekly counts and order values with Excel PivotTables.
